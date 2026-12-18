@@ -2732,6 +2732,7 @@ function FindProxyForURL(url, host) {
         || dnsDomainIs(host, "lzjscript.com") || shExpMatch(host, "*.lzjscript.com")
         || dnsDomainIs(host, "lzmtnews.org") || shExpMatch(host, "*.lzmtnews.org")
         || dnsDomainIs(host, "leonardo.ai") || shExpMatch(host, "*.leonardo.ai")
+        || dnsDomainIs(host, "mobilism.org") || shExpMatch(host, "*.mobilism.org")
         || dnsDomainIs(host, "my-formosa.com.tw") || shExpMatch(host, "*.my-formosa.com.tw")
         || dnsDomainIs(host, "moneynet.com.tw") || shExpMatch(host, "*.moneynet.com.tw")
         || dnsDomainIs(host, "master-insight.com") || shExpMatch(host, "*.master-insight.com")
