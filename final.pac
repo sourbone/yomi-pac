@@ -4004,6 +4004,7 @@ function FindProxyForURL(url, host) {
         || dnsDomainIs(host, "vrchat.com") || shExpMatch(host, "*.vrchat.com")
         || dnsDomainIs(host, "vrporn.com") || shExpMatch(host, "*.vrporn.com")
         || dnsDomainIs(host, "vtunnel.com") || shExpMatch(host, "*.vtunnel.com")
+        || dnsDomainIs(host, "welib.gl") || shExpMatch(host, "*.welib.gl")
         || dnsDomainIs(host, "waifulabs.com") || shExpMatch(host, "*.waifulabs.com")
         || dnsDomainIs(host, "womany.net") || shExpMatch(host, "*.womany.net")
         || dnsDomainIs(host, "wallhaven.cc") || shExpMatch(host, "*.wallhaven.cc")
